@@ -16,8 +16,8 @@ export const gridApp: AppDefinition<GridConfig> = {
   ],
   fields: [
     { key: "coin", label: "Market", type: "market", kind: "any", group: "Market", help: "Perps (BTC-PERP) or spot pairs (HYPE/USDC)." },
-    { key: "lower", label: "Lowest price", type: "number", min: 0, group: "Range" },
-    { key: "upper", label: "Highest price", type: "number", min: 0, group: "Range" },
+    { key: "lower", label: "Lowest price", type: "number", unit: "USDC", min: 0, group: "Range", help: "The bottom of the range. Set it below the current price." },
+    { key: "upper", label: "Highest price", type: "number", unit: "USDC", min: 0, group: "Range", help: "The top of the range. Set it above the current price." },
     { key: "grids", label: "Number of grids", type: "number", min: 2, max: 150, step: 1, group: "Range", help: "Price steps between the lowest and highest price." },
     {
       key: "spacing",
@@ -30,7 +30,7 @@ export const gridApp: AppDefinition<GridConfig> = {
       ],
     },
     { key: "investment", label: "Investment", type: "number", unit: "USDC", min: 0, group: "Size", help: "USDC the grid uses. On perps this is margin; size = investment × leverage." },
-    { key: "leverage", label: "Leverage (perps)", type: "number", unit: "×", min: 1, max: 50, step: 1, group: "Size" },
+    { key: "leverage", label: "Leverage (perps)", type: "number", unit: "×", min: 1, max: 50, step: 1, group: "Size", help: "Spot grids ignore it. Lower leverage keeps liquidation further away." },
     {
       key: "direction",
       label: "Direction (perps)",
@@ -52,9 +52,10 @@ export const gridApp: AppDefinition<GridConfig> = {
         { value: "wait", label: "Keep the orders and wait" },
         { value: "stop", label: "Stop the bot" },
       ],
+      help: "Waiting keeps the grid in place in case the price comes back.",
     },
   ],
-  defaults: { coin: "BTC", lower: 90_000, upper: 110_000, grids: 20, spacing: "geometric", investment: 500, leverage: 3, direction: "neutral", outOfRange: "wait" },
+  defaults: { coin: "BTC", lower: 55_000, upper: 65_000, grids: 20, spacing: "geometric", investment: 500, leverage: 3, direction: "neutral", outOfRange: "wait" },
   validate: validateGrid,
   create: () => new GridStrategy(),
   intervalMs: 4000,

@@ -1,7 +1,31 @@
-# Hypr Grid Bot
+<!-- hypr:header -->
+<p align="center">
+  <a href="https://hypr.markets?utm_source=github&utm_medium=grid-bot&utm_campaign=readme&utm_content=logo"><img src="docs/hypr-markets-logo.png" alt="Hypr Markets" width="72" height="72"></a>
+</p>
 
-A free desktop app for Mac, Windows and Linux that runs a grid bot on any Hyperliquid perp or spot market from your
-own computer. Made by [Hypr Markets](https://app.hypr.markets/downloads).
+<h1 align="center">Hyperliquid Grid Bot</h1>
+
+<p align="center"><b>Free grid trading bot for Hyperliquid perps and spot.</b><br>Free and open source, for Mac, Windows and Linux. Made by <a href="https://hypr.markets?utm_source=github&utm_medium=grid-bot&utm_campaign=readme&utm_content=byline">Hypr Markets</a>.</p>
+
+<p align="center">
+  <a href="https://github.com/hypr-markets/hyperliquid-grid-bot/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/hypr-markets/hyperliquid-grid-bot?label=release&color=9ABFBB"></a>
+  <a href="https://github.com/hypr-markets/hyperliquid-grid-bot/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/hypr-markets/hyperliquid-grid-bot/total?color=8FB3D4"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Linux-30343C">
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-30343C"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hypr-markets/hyperliquid-grid-bot/releases/latest/download/Hypr-Grid-Bot-mac.dmg"><b>Download for Mac</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/hypr-markets/hyperliquid-grid-bot/releases/latest/download/Hypr-Grid-Bot-windows-setup.exe"><b>Download for Windows</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/hypr-markets/hyperliquid-grid-bot/releases/latest/download/Hypr-Grid-Bot-linux.AppImage">Linux</a> &nbsp;·&nbsp;
+  <a href="https://app.hypr.markets/tools/hyperliquid-grid-bot?utm_source=github&utm_medium=grid-bot&utm_campaign=readme&utm_content=title">Website</a>
+</p>
+
+<p align="center"><img src="docs/screenshot-dashboard.png" alt="Hyperliquid Grid Bot dashboard running in practice mode" width="900"></p>
+<!-- /hypr:header -->
+
+
+
 
 ## What it does
 
@@ -22,9 +46,9 @@ A grid earns most when the price moves back and forth. A strong trend leaves it 
 
 | System  | File |
 | ------- | ---- |
-| Mac     | [Hypr-Grid-Bot-mac.dmg](https://github.com/hypr-markets/hypr-grid-bot/releases/latest/download/Hypr-Grid-Bot-mac.dmg) |
-| Windows | [Hypr-Grid-Bot-windows-setup.exe](https://github.com/hypr-markets/hypr-grid-bot/releases/latest/download/Hypr-Grid-Bot-windows-setup.exe) |
-| Linux   | [Hypr-Grid-Bot-linux.AppImage](https://github.com/hypr-markets/hypr-grid-bot/releases/latest/download/Hypr-Grid-Bot-linux.AppImage) |
+| Mac     | [Hypr-Grid-Bot-mac.dmg](https://github.com/hypr-markets/hyperliquid-grid-bot/releases/latest/download/Hypr-Grid-Bot-mac.dmg) |
+| Windows | [Hypr-Grid-Bot-windows-setup.exe](https://github.com/hypr-markets/hyperliquid-grid-bot/releases/latest/download/Hypr-Grid-Bot-windows-setup.exe) |
+| Linux   | [Hypr-Grid-Bot-linux.AppImage](https://github.com/hypr-markets/hyperliquid-grid-bot/releases/latest/download/Hypr-Grid-Bot-linux.AppImage) |
 
 The builds are not code-signed yet. On Windows, if SmartScreen warns you, choose **More info**, then **Run anyway**.
 On a Mac, open the app once, choose **Done** when macOS says it cannot verify it, then go to **System Settings >
@@ -40,13 +64,6 @@ The app never asks for your wallet's private key or seed phrase.
    withdraw or transfer your funds.**
 3. You can remove the key at any time on [app.hyperliquid.xyz/API](https://app.hyperliquid.xyz/API), or choose
    **Forget this key** in the app.
-
-## Fees
-
-The app is free. Every live order includes the Hypr Markets builder fee of **0.05%** of the order value, paid to
-builder address `0xeA6Ffd17204a06133a91482B15A185CfAD5E743a`, on top of Hyperliquid's own trading fees. You approve it
-once on Hyperliquid when you connect; Hyperliquid will not charge it otherwise. The fee is set in
-[`packages/core/src/builder.ts`](packages/core/src/builder.ts). Practice mode charges nothing real.
 
 ## Practice mode
 
@@ -77,6 +94,23 @@ Trading with leverage can lose money quickly, including more than you expected. 
 losing position, and a leveraged perp grid can be liquidated. Practice results are not a forecast. This app is a
 tool, not financial advice; you are responsible for your settings and trades. Hyperliquid may not be available where
 you live.
+
+<!-- hypr:more -->
+## Screenshots
+
+<p align="center"><img src="docs/screenshot-welcome.png" alt="Welcome screen: practice mode or connect your Hyperliquid account" width="900"></p>
+
+## More free Hyperliquid tools by Hypr Markets
+
+- [Hyperliquid Copy Trading Bot](https://github.com/hypr-markets/hyperliquid-copy-trading-bot): copy any Hyperliquid wallet or vault automatically.
+- [Hyperliquid Trading Bot](https://github.com/hypr-markets/hyperliquid-trading-bot): EMA cross, RSI, breakout and DCA strategies with stop-loss and take-profit.
+- [Hyperliquid Martingale & DCA Bot](https://github.com/hypr-markets/hyperliquid-martingale-dca-bot): safety orders, a take-profit that follows the average, and a stop-loss.
+- [Hyperliquid Portfolio Rebalancer](https://github.com/hypr-markets/hyperliquid-portfolio-rebalancer): hold a target crypto mix and rebalance automatically.
+- [Hyperliquid Funding Rate Arbitrage Bot](https://github.com/hypr-markets/hyperliquid-funding-rate-arbitrage-bot): delta-neutral spot long + perp short that collects funding.
+- [Hyperliquid Telegram & Discord Signal Bot](https://github.com/hypr-markets/hyperliquid-telegram-discord-signal-bot): auto-trade Telegram and Discord signals on Hyperliquid.
+
+All apps, guides and calculators: [hypr.markets](https://hypr.markets?utm_source=github&utm_medium=grid-bot&utm_campaign=readme&utm_content=more) · [Free Hyperliquid tools](https://app.hypr.markets/downloads?utm_source=github&utm_medium=grid-bot&utm_campaign=readme&utm_content=more) · [Hyperliquid calculators](https://app.hypr.markets/tools?utm_source=github&utm_medium=grid-bot&utm_campaign=readme&utm_content=more)
+<!-- /hypr:more -->
 
 ## License
 
