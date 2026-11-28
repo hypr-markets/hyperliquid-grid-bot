@@ -1,0 +1,70 @@
+{
+  "name": "hypr-grid-bot",
+  "productName": "Hypr Grid Bot",
+  "version": "0.1.0",
+  "description": "Free Hyperliquid grid bot for Mac and Windows by Hypr Markets",
+  "author": "Hypr Markets",
+  "license": "MIT",
+  "private": true,
+  "main": "dist/main.cjs",
+  "repository": "hypr-markets/hypr-grid-bot",
+  "homepage": "https://app.hypr.markets/tools/hyperliquid-grid-bot",
+  "build": {
+    "appId": "markets.hypr.grid-bot",
+    "productName": "Hypr Grid Bot",
+    "electronVersion": "38.2.2",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "package.json"
+    ],
+    "artifactName": "Hypr-Grid-Bot-${os}-${arch}.${ext}",
+    "mac": {
+      "category": "public.app-category.finance",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "identity": null
+    },
+    "dmg": {
+      "artifactName": "Hypr-Grid-Bot-mac.${ext}"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "artifactName": "Hypr-Grid-Bot-windows-setup.${ext}",
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Finance",
+      "artifactName": "Hypr-Grid-Bot-linux.${ext}"
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "hypr-markets",
+      "repo": "hypr-grid-bot",
+      "releaseType": "release"
+    }
+  }
+}
